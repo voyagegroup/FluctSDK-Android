@@ -1,0 +1,125 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "jp.fluct.mediation.gma",
+    "module": "gma-mediation",
+    "version": "9.17.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "minimumReleaseVariantMinimumReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "jp.fluct",
+          "module": "FluctSDK",
+          "version": {
+            "requires": "[9.17.2]"
+          }
+        },
+        {
+          "group": "jp.fluct.fluctsdk",
+          "module": "fullscreen-ads",
+          "version": {
+            "requires": "[9.17.2]"
+          }
+        },
+        {
+          "group": "jp.fluct.fluctsdk",
+          "module": "nativead-core",
+          "version": {
+            "requires": "[9.17.2]"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gma-mediation-9.17.2.aar",
+          "url": "gma-mediation-9.17.2.aar",
+          "size": 68532,
+          "sha512": "4d389b080d8975396b69b803614bb517e70810698a6ff48cd2fd3cf31003c10a9819a60ec78e5581fd2c4884497a636177ae089edf35ca34862ae9daf11e452b",
+          "sha256": "ce68a9317dda30a7b74cb528687f082bbf18fb7bb26891b99bd1b1305b695774",
+          "sha1": "84a433755f6f47e1eee9c8184c7f31134c5c2130",
+          "md5": "05343c376d314af0006983fb7388c598"
+        }
+      ]
+    },
+    {
+      "name": "minimumReleaseVariantMinimumReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.android.gms",
+          "module": "play-services-ads",
+          "version": {
+            "requires": "25.3.0"
+          }
+        },
+        {
+          "group": "jp.fluct",
+          "module": "FluctSDK",
+          "version": {
+            "requires": "[9.17.2]"
+          }
+        },
+        {
+          "group": "jp.fluct.fluctsdk",
+          "module": "fullscreen-ads",
+          "version": {
+            "requires": "[9.17.2]"
+          }
+        },
+        {
+          "group": "jp.fluct.fluctsdk",
+          "module": "nativead-core",
+          "version": {
+            "requires": "[9.17.2]"
+          }
+        },
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.4.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "gma-mediation-9.17.2.aar",
+          "url": "gma-mediation-9.17.2.aar",
+          "size": 68532,
+          "sha512": "4d389b080d8975396b69b803614bb517e70810698a6ff48cd2fd3cf31003c10a9819a60ec78e5581fd2c4884497a636177ae089edf35ca34862ae9daf11e452b",
+          "sha256": "ce68a9317dda30a7b74cb528687f082bbf18fb7bb26891b99bd1b1305b695774",
+          "sha1": "84a433755f6f47e1eee9c8184c7f31134c5c2130",
+          "md5": "05343c376d314af0006983fb7388c598"
+        }
+      ]
+    }
+  ]
+}

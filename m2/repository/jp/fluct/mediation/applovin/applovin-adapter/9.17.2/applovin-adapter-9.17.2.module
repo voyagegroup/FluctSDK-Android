@@ -1,0 +1,104 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "jp.fluct.mediation.applovin",
+    "module": "applovin-adapter",
+    "version": "9.17.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.2.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "minimumReleaseVariantMinimumReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "jp.fluct",
+          "module": "FluctSDK",
+          "version": {
+            "requires": "[9.17.2]"
+          }
+        },
+        {
+          "group": "jp.fluct.fluctsdk",
+          "module": "fullscreen-ads",
+          "version": {
+            "requires": "9.17.2"
+          }
+        },
+        {
+          "group": "com.applovin",
+          "module": "applovin-sdk",
+          "version": {
+            "requires": "13.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "applovin-adapter-9.17.2.aar",
+          "url": "applovin-adapter-9.17.2.aar",
+          "size": 19020,
+          "sha512": "b3cac263d5173bd6699d50a4260b3815a5cfbd13ed3e4b7350c13163275e2047721fb9b2f99cffdecb7e616609939215095aeaa9c79e1f5906e69a59c6b54ad4",
+          "sha256": "9cbd87b357d51d0d2204fb1f6e1718ba3a3429c5709dc9bed970634a77191f87",
+          "sha1": "229baa22775bf3773f2dd638b732296c472f5833",
+          "md5": "698edb8bef5e991d950592e0b5fb312e"
+        }
+      ]
+    },
+    {
+      "name": "minimumReleaseVariantMinimumReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "jp.fluct",
+          "module": "FluctSDK",
+          "version": {
+            "requires": "[9.17.2]"
+          }
+        },
+        {
+          "group": "jp.fluct.fluctsdk",
+          "module": "fullscreen-ads",
+          "version": {
+            "requires": "9.17.2"
+          }
+        },
+        {
+          "group": "com.applovin",
+          "module": "applovin-sdk",
+          "version": {
+            "requires": "13.6.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "applovin-adapter-9.17.2.aar",
+          "url": "applovin-adapter-9.17.2.aar",
+          "size": 19020,
+          "sha512": "b3cac263d5173bd6699d50a4260b3815a5cfbd13ed3e4b7350c13163275e2047721fb9b2f99cffdecb7e616609939215095aeaa9c79e1f5906e69a59c6b54ad4",
+          "sha256": "9cbd87b357d51d0d2204fb1f6e1718ba3a3429c5709dc9bed970634a77191f87",
+          "sha1": "229baa22775bf3773f2dd638b732296c472f5833",
+          "md5": "698edb8bef5e991d950592e0b5fb312e"
+        }
+      ]
+    }
+  ]
+}
